@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagamento - Plano Premium | FitPower Academia</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pagamento.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo">
+                <i class="fas fa-dumbbell"></i> FitPower
+            </a>
+            <div class="nav__actions">
+                <a href="index.html" class="btn btn--outline btn--small">
+                    <i class="fas fa-arrow-left"></i> Voltar
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main checkout-page">
+        <div class="container">
+            <div class="checkout-grid">
+                <div class="order-summary">
+                    <div class="summary-card featured">
+                        <div class="popular-badge">Mais Popular</div>
+                        <h2 class="summary-title">Resumo do Pedido</h2>
+                        
+                        <div class="plan-selected">
+                            <div class="plan-badge premium">Plano Premium</div>
+                            <div class="plan-price">
+                                <span class="price-currency">R$</span>
+                                <span class="price-amount">149</span>
+                                <span class="price-period">/mês</span>
+                            </div>
+                        </div>
+
+                        <div class="plan-features">
+                            <h3>O que está incluído:</h3>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Acesso total à academia</li>
+                                <li><i class="fas fa-check"></i> Todas as aulas coletivas</li>
+                                <li><i class="fas fa-check"></i> Avaliação física mensal</li>
+                                <li><i class="fas fa-check"></i> Treino personalizado</li>
+                                <li><i class="fas fa-check"></i> Consultoria nutricional</li>
+                                <li><i class="fas fa-check"></i> Acesso 7 dias por semana</li>
+                                <li><i class="fas fa-check"></i> App exclusivo</li>
+                            </ul>
+                        </div>
+
+                        <div class="price-breakdown">
+                            <div class="price-row">
+                                <span>Mensalidade</span>
+                                <span>R$ 149,00</span>
+                            </div>
+                            <div class="price-row">
+                                <span>Taxa de matrícula</span>
+                                <span class="discount">R$ 0,00</span>
+                            </div>
+                            <div class="price-row discount-row">
+                                <span>Desconto primeira mensalidade</span>
+                                <span class="discount">-R$ 20,00</span>
+                            </div>
+                            <div class="price-row total">
+                                <span>Total hoje</span>
+                                <span>R$ 129,00</span>
+                            </div>
+                            <small>Próximas mensalidades: R$ 149,00</small>
+                        </div>
+
+                        <div class="security-badge">
+                            <i class="fas fa-lock"></i>
+                            <span>Pagamento 100% seguro</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="payment-form-container">
+                    <h1 class="page-title">Finalize sua Assinatura Premium</h1>
+                    <p class="page-subtitle">Aproveite o desconto especial na primeira mensalidade!</p>
+
+                    <form class="payment-form" id="payment-form">
+                        <div class="form-section">
+                            <h3 class="section-title">
+                                <i class="fas fa-user"></i> Dados Pessoais
+                            </h3>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="nome">Nome Completo *</label>
+                                    <input type="text" id="nome" class="form-input" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">E-mail *</label>
+                                    <input type="email" id="email" class="form-input" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="telefone">Telefone *</label>
+                                    <input type="tel" id="telefone" class="form-input" placeholder="(00) 00000-0000" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="cpf">CPF *</label>
+                                    <input type="text" id="cpf" class="form-input" placeholder="000.000.000-00" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="data-nascimento">Data de Nascimento *</label>
+                                    <input type="date" id="data-nascimento" class="form-input" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3 class="section-title">
+                                <i class="fas fa-credit-card"></i> Método de Pagamento
+                            </h3>
+
+                            <div class="payment-methods">
+                                <label class="payment-method active">
+                                    <input type="radio" name="payment" value="credit" checked>
+                                    <div class="method-content">
+                                        <i class="fas fa-credit-card"></i>
+                                        <span>Cartão de Crédito</span>
+                                    </div>
+                                </label>
+                                <label class="payment-method">
+                                    <input type="radio" name="payment" value="debit">
+                                    <div class="method-content">
+                                        <i class="fas fa-money-check"></i>
+                                        <span>Cartão de Débito</span>
+                                    </div>
+                                </label>
+                                <label class="payment-method">
+                                    <input type="radio" name="payment" value="pix">
+                                    <div class="method-content">
+                                        <i class="fas fa-qrcode"></i>
+                                        <span>PIX</span>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <div id="card-details" class="card-details">
+                                <div class="form-group">
+                                    <label for="card-number">Número do Cartão *</label>
+                                    <input type="text" id="card-number" class="form-input" placeholder="0000 0000 0000 0000" maxlength="19">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="card-name">Nome no Cartão *</label>
+                                    <input type="text" id="card-name" class="form-input" placeholder="Como está no cartão">
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="card-expiry">Validade *</label>
+                                        <input type="text" id="card-expiry" class="form-input" placeholder="MM/AA" maxlength="5">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="card-cvv">CVV *</label>
+                                        <input type="text" id="card-cvv" class="form-input" placeholder="000" maxlength="4">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div id="pix-details" class="pix-details" style="display: none;">
+                                <div class="pix-info">
+                                    <i class="fas fa-info-circle"></i>
+                                    <p>Após confirmar, você receberá o QR Code do PIX para pagamento instantâneo.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <label class="checkbox-label">
+                                <input type="checkbox" required>
+                                <span>Aceito os <a href="#">termos de uso</a> e <a href="#">política de privacidade</a></span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                <span>Desejo receber novidades e promoções por e-mail</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn--primary btn--large btn--block">
+                            <i class="fas fa-lock"></i> Confirmar Pagamento - R$ 129,00
+                        </button>
+
+                        <div class="payment-security">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='24' viewBox='0 0 60 24'%3E%3Crect fill='%23ccc' width='60' height='24' rx='4'/%3E%3Ctext x='30' y='16' text-anchor='middle' fill='%23666' font-size='10' font-family='Arial'%3ESSL%3C/text%3E%3C/svg%3E" alt="SSL">
+                            <span>Seus dados estão protegidos com criptografia SSL</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+    <script src="js/pagamento.js"></script>
+</body>
+</html>
